@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title description">
+  <title id="title">Menu photo placeholder</title>
+  <desc id="description">A warm illustrated plate with leaves and a small flower.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f6e8d5"/>
+      <stop offset="1" stop-color="#e7cdb5"/>
+    </linearGradient>
+    <radialGradient id="plate">
+      <stop offset=".72" stop-color="#fffaf0"/>
+      <stop offset=".74" stop-color="#e4d6c6"/>
+      <stop offset=".79" stop-color="#fffaf0"/>
+      <stop offset=".81" stop-color="#d8bda7"/>
+      <stop offset=".84" stop-color="#f8efe2"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="320" rx="28" fill="url(#background)"/>
+  <circle cx="238" cy="164" r="118" fill="url(#plate)"/>
+  <path d="M173 181c18-39 47-59 83-58 30 1 54 18 67 45-28 3-44 17-62 35-30 29-58 27-88-22Z" fill="#c77c4a"/>
+  <path d="M179 179c32 17 58 13 83-13 18-19 35-29 57-31" fill="none" stroke="#f1c979" stroke-linecap="round" stroke-width="10"/>
+  <path d="M198 149c-20-19-41-17-55 0 18 12 35 13 55 0Zm105 43c22 8 40 1 48-17-19-4-34 2-48 17Z" fill="#698351"/>
+  <path d="M332 76c-8-20 1-37 18-43 5 19-1 34-18 43Zm-13 7c-20 7-36-2-41-20 19-4 33 3 41 20Z" fill="#71885d"/>
+  <path d="M318 83c3 17 1 29-7 39" fill="none" stroke="#71885d" stroke-linecap="round" stroke-width="5"/>
+  <g fill="#bc2a2b">
+    <circle cx="113" cy="237" r="8"/>
+    <circle cx="128" cy="225" r="8"/>
+    <circle cx="143" cy="237" r="8"/>
+    <circle cx="128" cy="251" r="8"/>
+  </g>
+  <circle cx="128" cy="238" r="5" fill="#da9073"/>
+  <path d="M82 276c27-18 52-17 73 0m166-13c22-14 44-13 66 2" fill="none" stroke="#bc2a2b" stroke-linecap="round" stroke-opacity=".32" stroke-width="4"/>
+</svg>
