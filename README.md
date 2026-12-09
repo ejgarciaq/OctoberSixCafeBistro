@@ -2,7 +2,7 @@
 
 A warm, responsive digital menu for a neighborhood cafe-bistro, with category filters, search, product photo previews, and WhatsApp reservation requests.
 
-Use the language selector in the header to switch the complete menu and reservation flow between English and Spanish. English is selected by default.
+Use the language selector in the header to switch the complete menu and reservation flow between Spanish and English. Spanish is selected by default.
 
 ## Open the menu
 

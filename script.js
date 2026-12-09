@@ -228,7 +228,7 @@ const originalDishContent = menuItems.map((item) => {
 });
 
 let activeCategory = "all";
-let currentLanguage = "en";
+let currentLanguage = "es";
 
 function normalizeText(value) {
   return value
@@ -321,7 +321,7 @@ for (const button of filterButtons) {
 
 searchInput.addEventListener("input", updateMenu);
 languageSelect.addEventListener("change", () => applyLanguage(languageSelect.value));
-updateMenu();
+applyLanguage(languageSelect.value);
 
 for (const image of document.querySelectorAll(".menu-item__image")) {
   const media = image.closest(".menu-item__media");
