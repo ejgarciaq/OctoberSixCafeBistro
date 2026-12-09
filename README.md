@@ -2,6 +2,8 @@
 
 A warm, responsive digital menu for a neighborhood cafe-bistro, with category filters, search, product photo previews, and WhatsApp reservation requests.
 
+Use the language selector in the header to switch the complete menu and reservation flow between English and Spanish. English is selected by default.
+
 ## Open the menu
 
 - Open `index.html` directly in a modern browser, or
@@ -24,6 +26,7 @@ Submitting the reservation form opens WhatsApp at https://wa.me/50670166160 with
 ## Features
 
 - Mobile-first layout with accessible navigation and menu sections.
+- English/Spanish language selector for menu content, controls, and reservation messages.
 - Eight menu categories with interactive category filters and search.
 - Local image previews with a shared placeholder for missing product photos.
 - Reservation form validation and a prefilled WhatsApp request.
