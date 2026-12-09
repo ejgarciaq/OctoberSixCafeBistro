@@ -19,7 +19,7 @@ Until a product photo exists, the menu displays `img/menu/placeholder.svg` with 
 
 All sample menu prices are illustrative CRC (Costa Rican colón) values, not verified cafe prices or an exact/live currency conversion. Replace them with confirmed prices before publishing.
 
-Submitting the reservation form opens WhatsApp at (https://wa.me/movilphone) with the entered details prefilled. The guest must review and send the message in WhatsApp; opening the request does not automatically send it or confirm a reservation.
+Submitting the reservation form opens WhatsApp at https://wa.me/50670166160 with the entered details prefilled. The guest must review and send the message in WhatsApp; opening the request does not automatically send it or confirm a reservation.
 
 ## Features
 
