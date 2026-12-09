@@ -98,6 +98,20 @@ textarea:focus-visible, dialog:focus-visible {
   text-transform: uppercase;
 }
 
+.language-picker { display: inline-flex; align-items: center; }
+.language-picker select {
+  min-height: 2.5rem;
+  padding: 0.4rem 1.8rem 0.4rem 0.7rem;
+  border: 1px solid rgb(255 255 255 / 48%);
+  border-radius: 999px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.language-picker select option { background: var(--color-card); color: var(--color-ink); }
+
 .header-reserve {
   display: inline-flex;
   align-items: center;
@@ -151,6 +165,7 @@ h1, .section-heading h2, .visit-banner h2, .reservation-modal h2 {
 }
 
 .hero h1 span { color: var(--color-ink); font-style: italic; }
+.hero h1 .hero-title__first { color: inherit; font-style: normal; }
 .hero__intro { max-width: 29rem; margin-bottom: 1.75rem; color: var(--color-muted); font-size: 1rem; }
 .hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
 
@@ -405,7 +420,7 @@ h1, .section-heading h2, .visit-banner h2, .reservation-modal h2 {
 @keyframes item-arrive { from { opacity: 0.55; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 
 @media (min-width: 620px) {
-  .site-header { min-height: 6rem; }
+  .site-header { min-height: 6rem; flex-wrap: wrap; gap: 0.75rem; }
   .brand__logo { width: 3.65rem; height: 3.65rem; }
   .hero { grid-template-columns: minmax(0, 1.2fr) minmax(16rem, 0.8fr); gap: 2rem; }
   .hero-feature { width: min(100%, 21rem); }
@@ -420,7 +435,7 @@ h1, .section-heading h2, .visit-banner h2, .reservation-modal h2 {
 }
 
 @media (min-width: 960px) {
-  .site-header { padding-top: 0.9rem; padding-bottom: 0.9rem; }
+  .site-header { flex-wrap: nowrap; padding-top: 0.9rem; padding-bottom: 0.9rem; }
   .header-reserve { padding: 0.55rem 0.8rem; border: 1px solid rgb(255 255 255 / 45%); border-radius: 999px; }
   .hero { min-height: 35rem; padding-top: 5.5rem; padding-bottom: 6.5rem; }
   .hero-feature { width: 23rem; justify-self: center; }

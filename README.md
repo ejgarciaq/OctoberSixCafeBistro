@@ -2,6 +2,8 @@
 
 A warm, responsive digital menu for a neighborhood cafe-bistro, with category filters, search, product photo previews, and WhatsApp reservation requests.
 
+Use the language selector in the header to switch the complete menu and reservation flow between Spanish and English. Spanish is selected by default.
+
 ## Open the menu
 
 - Open `index.html` directly in a modern browser, or
@@ -19,11 +21,12 @@ Until a product photo exists, the menu displays `img/menu/placeholder.svg` with 
 
 All sample menu prices are illustrative CRC (Costa Rican colón) values, not verified cafe prices or an exact/live currency conversion. Replace them with confirmed prices before publishing.
 
-Submitting the reservation form opens WhatsApp at (https://wa.me/movilphone) with the entered details prefilled. The guest must review and send the message in WhatsApp; opening the request does not automatically send it or confirm a reservation.
+Submitting the reservation form opens WhatsApp at https://wa.me/50670166160 with the entered details prefilled. The guest must review and send the message in WhatsApp; opening the request does not automatically send it or confirm a reservation.
 
 ## Features
 
 - Mobile-first layout with accessible navigation and menu sections.
+- English/Spanish language selector for menu content, controls, and reservation messages.
 - Eight menu categories with interactive category filters and search.
 - Local image previews with a shared placeholder for missing product photos.
 - Reservation form validation and a prefilled WhatsApp request.
